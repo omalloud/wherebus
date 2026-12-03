@@ -4,7 +4,7 @@ import SuggestionCard from "./SuggestionCard";
 import { lignes, stations } from "../Data";
 import { Heading, Divider, Text } from "@aws-amplify/ui-react";
 import { MapView } from "@aws-amplify/ui-react-geo";
-import { Marker, Popup, Source, Layer } from "react-map-gl";
+import { Marker, Popup, Source, Layer } from "react-map-gl/maplibre";
 import { Amplify } from "aws-amplify";
 import { fetchAuthSession } from "aws-amplify/auth";
 import "@aws-amplify/ui-react/styles.css";
